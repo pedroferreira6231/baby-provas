@@ -1,0 +1,1 @@
+{"id": "245:erdos_245.variants.two", "prova": "  have h3 := erdos_245 A h_inf hf\n  have h23 : (2 : EReal) ≤ 3 := by norm_cast\n  exact le_trans h23 h3", "auxiliares": "", "selo": "e105a41a94a2f6e966bebeb04e6dcabd66410a7027c76abea256a3bfaaaddc56", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-11-28 22:25"}

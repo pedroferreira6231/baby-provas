@@ -1,1 +1,0 @@
-{"id": "697:erdos_697.parts.ii", "prova": "exact (tendsto_const_nhds : Tendsto (fun (_ : ℕ) => (1 : ℝ)) atTop (𝓝 1))", "auxiliares": "", "selo": "75541ff7716102e0315e29893ba223ecc0f76599faf12773be2f0c1cc2a361bd", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-11-28 20:00"}

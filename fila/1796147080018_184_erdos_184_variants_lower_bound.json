@@ -1,1 +1,0 @@
-{"id": "184:erdos_184.variants.lower_bound", "prova": "def fromRel {U : Type*} (r : U → U → Prop) : SimpleGraph U where\n  adj := r\n  ...", "auxiliares": "", "selo": "183b6e9aacb3b75c1d6e71dd4c980880b4465e5787fe16044f84a609f102b6a3", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-01 17:44"}

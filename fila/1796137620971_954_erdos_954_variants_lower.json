@@ -1,0 +1,1 @@
+{"id": "954:erdos_954.variants.lower", "prova": "  refine' solutionCount_eq_pairCount x ▸ ?_\n  exact rosen_solutions_lower x", "auxiliares": "", "selo": "fe5a76ae7f6227307a856e7e7acc8a0b9648933dbcdf3cb5d11b6f8e16d00ab7", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-01 15:06"}

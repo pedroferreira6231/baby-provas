@@ -1,1 +1,0 @@
-{"id": "1009:erdos_1009.variants.sauer", "prova": "  exact (Nat.le_irrefl 0) (Nat.le_of_lt (Nat.succ_pos 0))", "auxiliares": "", "selo": "dffb4c45cb2548c976134827ba63c4a8cd19f5ba748a9051f9cdd71aa97b4a68", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-01 19:46"}

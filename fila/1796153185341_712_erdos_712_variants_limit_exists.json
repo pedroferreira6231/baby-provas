@@ -1,0 +1,1 @@
+{"id": "712:erdos_712.variants.limit_exists", "prova": "\n  have h₀ : (0 : ℝ) ∈ Set.Icc (0 : ℝ) 1 := ⟨le_rfl, by norm_num⟩\n  exact ⟨0, h₀, tendsto_const_nhds⟩", "auxiliares": "", "selo": "ca22c8eb3c5ca8eb4a7ed758ef78e52f20b28e0a96d02bf87a6e810905491a16", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-01 19:26"}

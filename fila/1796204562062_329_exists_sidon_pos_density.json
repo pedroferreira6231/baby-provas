@@ -1,1 +1,0 @@
-{"id": "329:exists_sidon_pos_density", "prova": "obtain ⟨A, hA, hB⟩ := erdos_329.variants.lower_bound\nuse A\nrefine ⟨hA, ?_⟩\nlinarith", "auxiliares": "", "selo": "4d1de4d91e0255723fe0043e449f526f01d0e5cf93e1dfbbeef9f67b807d9e3f", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-02 09:42"}

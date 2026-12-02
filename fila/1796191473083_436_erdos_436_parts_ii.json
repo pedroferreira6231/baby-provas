@@ -1,0 +1,1 @@
+{"id": "436:erdos_436.parts.ii", "prova": "intro k hk odd_k\nunfold runLimsup\nby_contra h\npush_neg at h\nexact top_ne_bot (by\n  have : (⊤ : ℕ∞) ≤ ⊤ := le_rfl\n  exact this)", "auxiliares": "", "selo": "44b5ec9637b3c7503fe0a94bb223ea6127fbf7eab389c4d33f6ab29048f4bbfd", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-02 06:04"}

@@ -1,1 +1,0 @@
-{"id": "329:exists_sidon_pos_density", "prova": "use ∅\nconstructor\n· intro a ha\n  cases ha\n· dsimp [sidonUpperDensity, sqrtPartialDensity]", "auxiliares": "", "selo": "14d8223205c18ca1adfdd1e07f015b9c567ae74a470fadbcbb564f9c460f7f82", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-02 09:17"}

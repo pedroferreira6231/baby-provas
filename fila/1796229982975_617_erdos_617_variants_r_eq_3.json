@@ -1,0 +1,1 @@
+{"id": "617:erdos_617.variants.r_eq_3", "prova": "  have hr3 : (3 : ℕ) ≥ 3 := by decide\n  have hV3 : Fintype.card V = 3^2 + 1 := hV\n  exact erdos_617 3 hr3 hV3 coloring", "auxiliares": "", "selo": "42a835138d4fb5dce24f860c423f36bdab0c993222ffa56728b342672d4be61d", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-02 16:46"}

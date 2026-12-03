@@ -1,0 +1,1 @@
+{"id": "358:f_id", "prova": "def Nat.card (s : Set α) : ℕ :=\n  if hs : s.Finite then Fintype.card (Set.Fintype s hs) else 0", "auxiliares": "", "selo": "c924954bf4db9ab850779b9087d4dd49b8e08470b1cf285048798612fb34f617", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-03 14:25"}

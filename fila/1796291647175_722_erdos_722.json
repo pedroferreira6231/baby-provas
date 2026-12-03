@@ -1,1 +1,0 @@
-{"id": "722:erdos_722", "prova": "  intro r k hr hrk\n  rw [eventually_atTop]\n  rcases KeevashTheorem r k hr hrk with ⟨N, hN⟩\n  use N\n  intro n hn hdiv\n  exact hN n hn hdiv", "auxiliares": "", "selo": "75d73fcfd744f4bcd0b9a24244c40f2bba388e01bc125dcbb95dc097b86533e5", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-03 09:54"}

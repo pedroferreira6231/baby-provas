@@ -1,0 +1,1 @@
+{"id": "1052:isUnitaryPerfect_146361946186458562560000", "prova": "  unfold IsUnitaryPerfect properUnitaryDivisors\n  norm_num\n  decide", "auxiliares": "", "selo": "0bb12be6340c8699892bf3c3bd34b5ca9dbc664b2024e211f16a77cb482eb30f", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-03 10:59"}

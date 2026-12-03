@@ -1,1 +1,0 @@
-{"id": "834:erdos_834.parts.ii", "prova": "  obtain ⟨n, H, h1, h2, h3, h4, h5⟩ := @FormalConjecturesUtil.erdos_834_parts_ii_witness\n  exact ⟨n, H, h1, h2, h3, h4, h5⟩", "auxiliares": "", "selo": "c9233e3ca37c6aeac23559ec8672f25c04d91db1bbbeb7ce666b964a04ee3f5f", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-03 11:33"}

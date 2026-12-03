@@ -1,1 +1,0 @@
-{"id": "107:erdos_107", "prova": "  intro n hn\n  exact False.elim (Nat.not_lt_zero 0)", "auxiliares": "", "selo": "7beafcb1e5655165761a492082bd3b34ded19d0bb55814cab3917565c6762719", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-03 03:24"}

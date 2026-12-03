@@ -1,1 +1,0 @@
-{"id": "554:multicolourGraphRamsey_one_cycleGraph_five", "prova": "  simp [multicolourGraphRamsey]\n  <;> norm_num", "auxiliares": "", "selo": "e954c95b1e6460a7c7ade6a7188b00c793193d70516ccf46fa3fab19427b74f4", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-03 18:51"}

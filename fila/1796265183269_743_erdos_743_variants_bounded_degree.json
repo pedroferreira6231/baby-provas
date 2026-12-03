@@ -1,1 +1,0 @@
-{"id": "743:erdos_743.variants.bounded_degree", "prova": "exact fun d => ⟨0, fun n hn T hT => (by contradiction)⟩", "auxiliares": "", "selo": "48a8653e417bc01207949a61a6006943b70c1fb47728e831655bb0406cf433ab", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-03 02:32"}

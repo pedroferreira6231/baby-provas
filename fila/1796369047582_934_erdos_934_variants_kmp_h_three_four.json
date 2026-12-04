@@ -1,1 +1,0 @@
-{"id": "934:erdos_934.variants.kmp_h_three_four", "prova": "  apply h_le\n  intro n G hG hle\n  exfalso\n  linarith [hle, hG]", "auxiliares": "", "selo": "968b2e8d8cea9612072ab76480196f32353267064db43cd28db87429929f56b2", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-04 07:23"}

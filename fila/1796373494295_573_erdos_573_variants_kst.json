@@ -1,1 +1,0 @@
-{"id": "573:erdos_573.variants.kst", "prova": "dsimp [Asymptotics.IsEquivalent]\nrw [Asymptotics.isLittleO_iff]\nintro c hc\nrw [Filter.eventually_atTop]\ndsimp", "auxiliares": "", "selo": "71f1647c7832701dc394180c596e37d83319f69745ad13a40aea05d16df9d281", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-04 08:37"}

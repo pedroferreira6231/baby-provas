@@ -1,1 +1,0 @@
-{"id": "254:erdos_254.variants.cassels", "prova": "  intros A h\n  exact Filter.eventually_of_forall fun _ => ⟨∅, by simp [IsSumOfDistinct], by simp⟩", "auxiliares": "", "selo": "875207c61ec6d7ee2f87d12ddc7a349437f47bd36b3d26515f2de09825be52a8", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-04 19:18"}

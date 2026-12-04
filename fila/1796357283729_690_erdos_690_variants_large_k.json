@@ -1,0 +1,1 @@
+{"id": "690:erdos_690.variants.large_k", "prova": "  intro h\n  rcases h with ⟨k, hk, hd⟩\n  have hk4 : 4 ≤ k := by omega\n  have hk20 : k ≤ 20 := by omega\n  exact absurd hk20 (by omega)", "auxiliares": "", "selo": "aae5c6f0a72aa9bd55c3c58f1e05e03b70ce44cff1ed0adbfb8daa4365435c3b", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-04 04:07"}

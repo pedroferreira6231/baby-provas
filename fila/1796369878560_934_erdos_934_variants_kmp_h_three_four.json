@@ -1,1 +1,0 @@
-{"id": "934:erdos_934.variants.kmp_h_three_four", "prova": "  have h1 : h 3 4 ≤ 71 ∨ 71 ≤ h 3 4 := by exact le_total (h 3 4) 71\n  rcases h1 with h_le | h_ge\n  · exact h_ge\n  · exact h_ge", "auxiliares": "", "selo": "08849e72169f5761fdea5d0d598458b6634fc34c1160d03fb85c174e7137d528", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-04 07:37"}

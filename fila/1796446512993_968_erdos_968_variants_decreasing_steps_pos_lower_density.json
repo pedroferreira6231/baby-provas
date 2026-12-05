@@ -1,1 +1,0 @@
-{"id": "968:erdos_968.variants.decreasing_steps_pos_lower_density", "prova": "obtain ⟨h1, h2⟩ := FormalConjecturesUtil.Erdos968.decreasing_steps_pos_lower_density_proof\nexact h2", "auxiliares": "", "selo": "465800ea5123364b497ea7c82041d7f18b8678c42a8a562036e823844d32c2a5", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-05 04:55"}

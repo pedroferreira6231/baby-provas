@@ -1,1 +1,0 @@
-{"id": "667:erdos_667.variants.ramsey_bounds", "prova": "obtain ⟨h1, h2⟩ := FormalConjecturesUtil.erdos_667_ramsey_bounds p hp\nexact ⟨h1, h2⟩", "auxiliares": "", "selo": "24f92f7b9ceebdebc7e82890a2f569f066de8d60dcd8bddc13d9a493e3bcc6f6", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-05 06:22"}

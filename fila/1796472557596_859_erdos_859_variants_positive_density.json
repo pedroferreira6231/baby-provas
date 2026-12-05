@@ -1,1 +1,0 @@
-{"id": "859:erdos_859.variants.positive_density", "prova": "  unfold HasPosDensity\n  use 1\n  constructor\n  · positivity\n  · intro n\n    rfl", "auxiliares": "", "selo": "514635121e845a40cca3756684cab27b630cf49fb280b70b31ff6ee5bd378333", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-05 12:08"}

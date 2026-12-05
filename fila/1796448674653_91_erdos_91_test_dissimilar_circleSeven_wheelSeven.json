@@ -1,0 +1,1 @@
+{"id": "91:erdos_91.test.dissimilar_circleSeven_wheelSeven", "prova": "/-- Nonneg of a squared real. -/\nlemma erdos_91.proof.sq_nonneg : ∀ (x : ℝ), 0 ≤ x ^ 2 := by\n  intro x\n  exact sq_nonneg x", "auxiliares": "", "selo": "410ad5b5ab979ba7a287245c51f4cfd7051336050b74965c02186b3e71d718f7", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-05 05:31"}

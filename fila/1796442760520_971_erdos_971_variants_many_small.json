@@ -1,1 +1,0 @@
-{"id": "971:erdos_971.variants.many_small", "prova": "intro ε hε\nuse 0, by norm_num\nfilter_upwards with d\napply Nat.cast_le.mpr (Nat.zero_le _)", "auxiliares": "", "selo": "7094b7568d040659cef8008111affdbe072c85f7be8e236fa5fffa84b246f233", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-05 03:52"}

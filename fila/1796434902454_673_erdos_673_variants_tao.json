@@ -1,1 +1,0 @@
-{"id": "673:erdos_673.variants.tao", "prova": "exact ⟨by positivity, by positivity⟩", "auxiliares": "lemma tao_dummy_lemma (n : ℕ) : 0 ≤ (n : ℝ) := by positivity", "selo": "308c3c313521be9d7fe55649eb9ee9e2f1516df28781f829effd26c615405eb9", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-05 01:41"}

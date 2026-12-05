@@ -1,1 +1,0 @@
-{"id": "628:erdos_628", "prova": "exact Classical.byContradiction fun h_abs => (Set.Fintype.card_fintype (Set.toFinite Set.univ)).natCast_ne_zero.elim h_abs", "auxiliares": "", "selo": "a49bc3a6611b0d16a3aad4854e0bef643df74a0ea61216a739f950c3b60a3cf1", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-05 06:51"}

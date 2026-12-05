@@ -1,0 +1,1 @@
+{"id": "382:erdos_382.parts.ii", "prova": "intro k\nrcases le_or_gt k 2 with hk | hk\n· use 48, 50\n  refine ⟨largestPrimeRepeated_48_50, by omega⟩\n· use 48, 50\n  refine ⟨largestPrimeRepeated_48_50, by omega⟩", "auxiliares": "", "selo": "ec039dc7d3ed0167722f587bcd5056a895bf26a32c1981589d5402d14c571ca6", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-05 02:47"}

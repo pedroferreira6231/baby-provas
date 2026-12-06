@@ -1,1 +1,0 @@
-{"id": "202:erdos_202.variants.erdos_szemeredi", "prova": "theorem erdos_202.variants.erdos_szemeredi :\n    (fun N => (f N : ℝ)) =o[atTop] (fun N : ℕ => (N : ℝ))", "auxiliares": "", "selo": "df88d17095403e320e419038ffc52c3fe2630863135e2953269a37a72de84009", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-06 11:15"}

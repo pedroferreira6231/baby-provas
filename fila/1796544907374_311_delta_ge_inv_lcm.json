@@ -1,0 +1,1 @@
+{"id": "311:delta_ge_inv_lcm", "prova": "theorem lcm_dvd {s : Finset α} {f : α → ℕ} (h : a ∈ s) : f a ∣ lcm s f", "auxiliares": "", "selo": "fbce37f831ef311c394f4c2e6464768d74743e2eb9f49aacef36d5678368986a", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-06 08:14"}

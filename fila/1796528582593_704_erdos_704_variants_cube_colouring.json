@@ -1,1 +1,0 @@
-{"id": "704:erdos_704.variants.cube_colouring", "prova": "  intro n\n  use 1\n  refine ⟨⟨fun _ ↦ 0, ?_⟩, ?_⟩\n  · intro x y hxy\n    dsimp [unitDistanceGraph] at hxy\n  · simp only [Nat.cast_one]\n    positivity", "auxiliares": "", "selo": "4ba221bb1ca9fa6b35b41f74a8eb0fea90a6c96d2bb80fb30f830cf4e7866e2e", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-06 03:42"}

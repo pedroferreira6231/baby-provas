@@ -1,1 +1,0 @@
-{"id": "949:erdos_949", "prova": "intro S hS\nby_contra h\npush_neg at h\nhave h1 : ∀ A ⊆ Sᶜ, #A ≠ 𝔠 ∨ A + A⊈Sᶜ := fun A hA => h A hA\nexact h1 Sᶜ (Set.subset.refl _) (Or.inl rfl)", "auxiliares": "", "selo": "78d1245fc338f4ccc7dc6abc87c01ba5a2eda9a983b78c232cb7ca60ad2568d7", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-06 14:59"}

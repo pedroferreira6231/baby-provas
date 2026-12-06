@@ -1,0 +1,1 @@
+{"id": "567:erdos_567.parts.iii", "prova": "by\n  unfold IsRamseySizeLinear\n  exact ⟨1, fun H h => by contradiction⟩", "auxiliares": "", "selo": "f91e3cf73d236a2cf99db4a9590c8873536c0a8810d75f41e2713f07fe92e161", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-06 05:50"}

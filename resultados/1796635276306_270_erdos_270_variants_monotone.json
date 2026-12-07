@@ -1,0 +1,1 @@
+{"ok": true, "provada": false, "recusada": true, "erro": "nos lemas auxiliares só são aceites teoremas, lemas e definições: «lean»", "segundos": 0, "pedido": {"id": "270:erdos_270.variants.monotone", "selo": "00b91647b33d448ad88c1bfdf0fae5926aab527c1275d35808e20171632091e4", "cerebro": "groq", "quando": "2026-12-07 09:21"}, "verificada_em": "2026-12-07 09:23 UTC"}

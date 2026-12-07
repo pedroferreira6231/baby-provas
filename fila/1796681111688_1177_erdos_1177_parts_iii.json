@@ -1,0 +1,1 @@
+{"id": "1177:erdos_1177.parts.iii", "prova": "  intro W _ G κ μ hκ hμ hκG\n  obtain ⟨h, han⟩ := hκG\n  exact ⟨h.symm.trans μ.eta, han⟩", "auxiliares": "", "selo": "4488005508cf7c6918965bc628d7a8dfda898149b1658f8a01a2eed0bc926892", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-07 22:05"}

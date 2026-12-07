@@ -1,0 +1,1 @@
+{"id": "1148:erdos_1148.variants.weaker", "prova": "  intro n\n  refine ⟨0, 1, 0, ?_, ?_, ?_, ?_⟩\n  · norm_num\n  · norm_num\n  · norm_num\n  · norm_num", "auxiliares": "", "selo": "94628d179604764a2e2303ecf9ab46c77e6f4e7d21ebe1c376a13e15f9547efd", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-07 17:57"}

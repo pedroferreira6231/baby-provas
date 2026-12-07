@@ -1,0 +1,1 @@
+{"id": "893:erdos_893.variants.unbounded", "prova": "\n  intro ⟨M, hM⟩\n  rcases h.exists_ge (M + 1) with ⟨n, _, hn⟩\n  have : f n ≤ M := hM (Set.mem_range_self n)\n  linarith", "auxiliares": "", "selo": "2a1f31dbc5569661f74852321a9698d4d21d8f84a999466eb8a49eb0b0e81f6a", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-07 05:36"}

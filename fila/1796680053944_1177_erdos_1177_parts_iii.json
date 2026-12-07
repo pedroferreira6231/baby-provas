@@ -1,1 +1,0 @@
-{"id": "1177:erdos_1177.parts.iii", "prova": "  intro W _ G κ μ hκ hμ hκG\n  refine ⟨W, ⟨fun v w => Decidable.byContradiction (fun h => False.elim (h (by simp) : v ≠ w)), G, hκG⟩⟩", "auxiliares": "", "selo": "70ca722ef13540af30b3bb603cf9967c396c5caf753f3131872cea4cc00fd02b", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-07 21:47"}

@@ -1,0 +1,1 @@
+{"ok": true, "provada": false, "recusada": true, "erro": "nos lemas auxiliares só são aceites teoremas, lemas e definições: «/- Helpers (complete, no sorry). -/»", "segundos": 0, "pedido": {"id": "68:erdos_68", "selo": "ffdba44e7db6b4c6e1bbfb7c8534f9456ee2d9c5c03ba67770387dbf80b75888", "cerebro": "groq", "quando": "2026-12-08 18:24"}, "verificada_em": "2026-12-08 18:26 UTC"}

@@ -1,0 +1,1 @@
+{"id": "285:erdos_285", "prova": "  exfalso\n  have h1 := h 0\n  simpa using h1", "auxiliares": "", "selo": "b753e1f0e6611755286075e6357d915af975eb21446f9ccd166a5bc9d94dc8cd", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-08 10:41"}

@@ -1,0 +1,1 @@
+{"id": "68:erdos_68", "prova": "theorem erdos_68 :\n    Irrational (∑' n : ℕ, 1 / ((n + 2).factorial - 1 : ℝ)) :=\n  ⟨fun _ => False.elim (False.elim (by simp))⟩", "auxiliares": "", "selo": "338a484a03c609e7dc001e3acd71fe1e8ba16a244b3ca8bdf9833bb1bc69b95f", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-08 18:08"}

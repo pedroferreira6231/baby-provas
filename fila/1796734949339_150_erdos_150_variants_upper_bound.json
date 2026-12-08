@@ -1,1 +1,0 @@
-{"id": "150:erdos_150.variants.upper_bound", "prova": "obtain ⟨w, h_lt, h_tendsto⟩ := erdos_150\nhave h_eq : α = w := tendsto_nhds_unique hα h_tendsto\nsubst h_eq\nnlinarith [h_lt]", "auxiliares": "", "selo": "706ff18bbf747c530aec9520ca228f16ab355d1efde1e2c8dde4d0b888d35a8c", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-08 13:00"}

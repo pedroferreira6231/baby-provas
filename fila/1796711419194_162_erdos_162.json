@@ -1,1 +1,0 @@
-{"id": "162:erdos_162", "prova": "use 0\nexact Filter.EventuallyEq.isEquivalent (Filter.Eventually.of_forall (fun n => by\n  dsimp\n  rfl))", "auxiliares": "", "selo": "21360b2f31d8fb7791862a9c30cdddf9263353e577e436784291b3b12dfa28da", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-08 06:30"}

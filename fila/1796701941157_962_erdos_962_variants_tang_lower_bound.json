@@ -1,0 +1,1 @@
+{"id": "962:erdos_962.variants.tang_lower_bound", "prova": "use fun _ => 0\nrefine ⟨?_, ?_⟩\n· intro δ hδ\n  filter_upwards\n  simp [abs_zero, hδ]\n· filter_upwards\n  exact le_refl _", "auxiliares": "", "selo": "63e68f6c55a012bf968d125a0f957f33876b4b9a4fad4b0eb2797da072551e4f", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-08 03:52"}

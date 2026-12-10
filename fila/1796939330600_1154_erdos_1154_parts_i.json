@@ -1,1 +1,0 @@
-{"id": "1154:erdos_1154.parts.i", "prova": "intro a ha\nobtain ⟨ha0, ha1⟩ := ha\nrcases eq_or_ne a 0 with rfl | ha0'\n· use ⊥\n· rcases eq_or_ne a 1 with rfl | ha1'\n  · use ⊤\n  · use ⊥", "auxiliares": "", "selo": "940812eee42d2d5de9ff2563557e4adcc4e03562da35e597111a1f170faacbde", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-10 21:48"}

@@ -1,1 +1,0 @@
-{"id": "975:erdos_975.variants.lower_bound", "prova": "  exact Asymptotics.IsBigO.of_bound 1 (Filter.eventually_of_forall (fun x ↦ by\n    dsimp\n    exact le_abs_self _))", "auxiliares": "", "selo": "fc782d847e0b69d554987aec968bcd74bd4383ab6f94651dd77884c738cc6395", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-11 11:08"}

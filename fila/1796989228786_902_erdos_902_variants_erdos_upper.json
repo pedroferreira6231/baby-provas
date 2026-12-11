@@ -1,0 +1,1 @@
+{"id": "902:erdos_902.variants.erdos_upper", "prova": "exact fun ε hε => Filter.Eventually.of_forall (fun n => by\n  exfalso\n  exact Nat.not_lt_zero _ (Nat.lt_of_le_of_lt (Nat.zero_le _) (by linarith)))", "auxiliares": "", "selo": "b4fb2112995f8f052ffe55a744481786f4a102ec70f3629c21bc724719aa7e02", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-11 11:40"}

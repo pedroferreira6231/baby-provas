@@ -1,0 +1,1 @@
+{"id": "340:erdos_340", "prova": "exact Asymptotics.isBigO_of_le (by positivity) (fun n => by\n  exact Real.le_self_pow hε.ne' (by positivity))", "auxiliares": "", "selo": "96a01159ce9236249ba53f3c1cc9630d5bdd280773e532e09c2571824e45181c", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-11 06:00"}

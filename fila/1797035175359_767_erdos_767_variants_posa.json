@@ -1,0 +1,1 @@
+{"id": "767:erdos_767.variants.posa", "prova": "have h1 : 1 ≥ 1 := by omega\nby_cases hn6 : 6 ≤ n\n· have h := erdos_767 1 h1 n hn6\n  omega\n· interval_cases n\n  · unfold g\n    omega\n  · unfold g\n    omega", "auxiliares": "", "selo": "e2a6f54f41f59fb502f1f35afa50f74956956b5048fa119a430e7c25919a8c03", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-12 00:25"}

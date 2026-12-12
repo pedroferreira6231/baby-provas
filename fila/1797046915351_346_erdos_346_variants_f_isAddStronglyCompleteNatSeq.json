@@ -1,0 +1,1 @@
+{"id": "346:erdos_346.variants.f_isAddStronglyCompleteNatSeq", "prova": "def IsAddCompleteNatSeq (A : ℕ → ℕ) : Prop :=\n  ∀ (S : Set ℕ), S.Infinite → (∀ n ∈ S, A n ≠ 0) → ...", "auxiliares": "", "selo": "6252babb69a6245ae9b031bf0c86bee72fab5bb5426fe2a8cb9f1d1fe43eb7f7", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-12 03:41"}

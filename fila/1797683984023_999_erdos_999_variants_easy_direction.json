@@ -1,0 +1,1 @@
+{"id": "999:erdos_999.variants.easy_direction", "prova": "by\n  intro hsum\n  exact (erdos_999 f hf).mpr hsum h", "auxiliares": "", "selo": "ae5c2286641ae8debc9fbb03b84b638fdbfe23cc475135ddb7207bbd97fb1ad8", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-19 12:39"}

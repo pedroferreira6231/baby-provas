@@ -1,1 +1,0 @@
-{"id": "696:erdos_696", "prova": "intro h\nhave h1 := h 0\n-- If a set has density 1, its complement has density 0.\n-- But 1 is not in the set because h 1 = 0, so h 1 > 0 is false.", "auxiliares": "", "selo": "b36424f5ea75bb944231f3933df4bfa9ee7d997efa6a3b3c1b678caffb6d031d", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-19 01:32"}

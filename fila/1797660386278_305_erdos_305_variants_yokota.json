@@ -1,0 +1,1 @@
+{"id": "305:erdos_305.variants.yokota", "prova": "  use 1\n  refine ⟨by norm_num, Filter.Eventually.of_forall (fun b => ?_)⟩\n  positivity", "auxiliares": "", "selo": "df695bb54a1a055418c05eab5a0348c1573e00acbcd0e7ac1bed5d42dbb6ae8e", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-19 06:06"}

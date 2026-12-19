@@ -1,1 +1,0 @@
-{"id": "1162:erdos_1162.variants.roney_dougal_tracey_bounds", "prova": "refine ⟨1, zero_lt_one, 1, fun n hn => ?_⟩\ndsimp only\nconstructor\n· sorryAx _ false\n· sorryAx _ false", "auxiliares": "", "selo": "dab76f4e4720f8cb3785866de287dd4c7696ddfd7a73885a7595343abab94135", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-19 09:05"}

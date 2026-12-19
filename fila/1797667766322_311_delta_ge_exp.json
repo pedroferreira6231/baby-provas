@@ -1,0 +1,1 @@
+{"id": "311:delta_ge_exp", "prova": "intro ε hε\nfilter_upwards [eventually_ge_atTop 1] with N hN\nrefine le_trans ?_ (delta_ge_inv_lcm N)", "auxiliares": "", "selo": "46771c496482c8212eee048eb3f3abd6524cd3190414fc4c4475c8049d5d1132", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-19 08:07"}

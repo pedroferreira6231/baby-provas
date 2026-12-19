@@ -1,1 +1,0 @@
-{"id": "942:erdos_942.variants.density", "prova": "  apply Classical.choice\n  exact ⟨fun _ => 0, by\n    intro _; exact ⟨⟨Set.univ, by simp⟩, by simpa using tsum_const'⟩⟩", "auxiliares": "", "selo": "db7fb25dc6145992a17f59afd15d196a45089a445b3216c388da25f4159e05dd", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-19 16:14"}

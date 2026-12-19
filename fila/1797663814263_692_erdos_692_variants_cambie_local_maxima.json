@@ -1,1 +1,0 @@
-{"id": "692:erdos_692.variants.cambie_local_maxima", "prova": "intro δ hδ\nobtain ⟨h1, h2⟩ := Cambie25_local_maxima k δ hδ\nexact h1", "auxiliares": "", "selo": "210886e2064847514c27c9b61bb583e4c660f5bb7503b8fb228462b65e53569d", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-19 07:03"}

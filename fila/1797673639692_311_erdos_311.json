@@ -1,1 +1,0 @@
-{"id": "311:erdos_311", "prova": "refine ⟨1 / 2, ⟨by norm_num, by norm_num⟩, ?_⟩\nrw [Metric.tendsto_atTop]\nintro ε hε", "auxiliares": "", "selo": "88c0c993335b6482f95e06aabd2125bf2ec84a414746820d1cd75e272dc5e408", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-19 09:44"}

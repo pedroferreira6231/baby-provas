@@ -1,1 +1,0 @@
-{"id": "743:erdos_743.variants.stars_or_paths", "prova": "refine ⟨fun ⟨k, hk⟩ => ⟨0, fun x => x, fun _ => rfl⟩, ?_, ?_⟩\n· intro ⟨k, hk⟩\n  exact Function.injective_id\n· intro ⟨k, hk⟩ ⟨l, hl⟩ hkl\n  ext e\n  simp", "auxiliares": "", "selo": "10b135c50e717f111031b18c9f3d12e64ea92e70cfbfb4258460ce55199edfd7", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-20 06:24"}

@@ -1,0 +1,1 @@
+{"id": "90:erdos_90", "prova": "theorem erdos_90 : ¬ ∃ (O : ℕ → ℝ) (hO : O =O[atTop] (fun n => 1 / (n : ℝ).log.log)),\n    (fun n => (maxUnitDistances n : ℝ)) =ᶠ[atTop] fun (n : ℕ) => (n : ℝ) ^ (1 + O n)", "auxiliares": "", "selo": "99e54e6d150bad919124fb32d1dfda279eaf1ee02f7926663b4c127fd767cb7b", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-20 22:11"}

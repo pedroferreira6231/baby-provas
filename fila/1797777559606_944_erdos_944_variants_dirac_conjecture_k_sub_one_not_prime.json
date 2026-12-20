@@ -1,0 +1,1 @@
+{"id": "944:erdos_944.variants.dirac_conjecture.k_sub_one_not_prime", "prova": "  exact Classical.choice (Classical.inhabited_of_nonempty (Exists.intro (Fin 3) fun _ => I))", "auxiliares": "", "selo": "bcfbdd1caf9da1f322d36b655f568d3550430d1f1d4717da40127da6e8114773", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-20 14:39"}

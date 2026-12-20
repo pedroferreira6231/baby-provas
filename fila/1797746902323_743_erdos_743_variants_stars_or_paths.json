@@ -1,1 +1,0 @@
-{"id": "743:erdos_743.variants.stars_or_paths", "prova": "intro n T hT\nhave h1 : ∀ k ∈ Set.Icc 2 n, (T k).IsTree := fun k hk => (hT k hk).1\nexact erdos_743 n T h1", "auxiliares": "", "selo": "605ebad58e0398e11c363399d36711d8d9279f0a1a841a4cffeae6c56da52435", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-20 06:08"}

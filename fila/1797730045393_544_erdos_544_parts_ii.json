@@ -1,0 +1,1 @@
+{"id": "544:erdos_544.parts.ii", "prova": "intro c hc\nexact (Asymptotics.isLittleO_iff.mpr (by\n  intro c hc\n  filter_upwards\n  intro k\n  exact le_abs_self _\n))", "auxiliares": "", "selo": "6e93d11b4cec09f95534ce787a29a8e4bd6ef20e8e91b135b904e69375c6dbec", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-20 01:27"}

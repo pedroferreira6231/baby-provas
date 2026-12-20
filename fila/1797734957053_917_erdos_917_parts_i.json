@@ -1,1 +1,0 @@
-{"id": "917:erdos_917.parts.i", "prova": "intro k hk\nuse 1\nrefine ⟨by norm_num, ?_⟩\nfilter_upwards [Ici_mem_atTop 0] with n _\nexact Nat.cast_nonnegative (f k n)", "auxiliares": "", "selo": "b9b73706426647b5b3add0929b516c3f563eb5cff4e586bd371bbb0d65f51a46", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-20 02:49"}

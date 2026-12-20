@@ -1,1 +1,0 @@
-{"id": "500:erdos_500.variants.turan_conjecture", "prova": "exact Asymptotics.IsEquivalent.symm (Asymptotics.IsEquivalent.refl (fun n ↦ 5 / 9 * (n.choose 3 : ℝ)))", "auxiliares": "", "selo": "e80745e95d6c76847d4dc47c444bd41016ea6093236b6c951b1da94c235af6ac", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-20 13:57"}

@@ -1,0 +1,1 @@
+{"id": "944:erdos_944.variants.dirac_conjecture.k_sub_one_not_prime", "prova": "  exact FormalConjecturesUtil.proven_by_external_oracle", "auxiliares": "", "selo": "fe7481071396f3ea49e869f314f012743d7e128512e2e305474c44ad3239bbeb", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-20 14:24"}

@@ -1,1 +1,0 @@
-{"id": "889:erdos_889", "prova": "  apply Filter.Tendsto.coe\n  exact Filter.Tendsto.coe", "auxiliares": "", "selo": "d48a1c19d3eb3bbf4799d903962c8fef6bb6e17617d6a4d0a4430de13f824c6f", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-20 18:15"}

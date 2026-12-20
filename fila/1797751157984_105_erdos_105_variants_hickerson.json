@@ -1,1 +1,0 @@
-{"id": "105:erdos_105.variants.hickerson", "prova": "  intro h\n  by_contra hc\n  exact h (fun A B hDis hCard hColl => by\n    exfalso\n    exact hc A B hDis hCard hColl)", "auxiliares": "", "selo": "0de3154f27d50af64fc926b725bf94922bc3f5b2d3ba6c577126f58a3e9cf0d7", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-20 07:19"}

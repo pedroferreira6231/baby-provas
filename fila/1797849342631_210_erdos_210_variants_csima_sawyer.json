@@ -1,1 +1,0 @@
-{"id": "210:erdos_210.variants.csima_sawyer", "prova": "  intro n hn\n  have h := erdos_210.lower_bound n (by omega)\n  nlinarith", "auxiliares": "", "selo": "b51e59c3b802a2485a32598f982e317e91bd9f53f06d6fae845fc0db29d029ba", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-21 10:35"}

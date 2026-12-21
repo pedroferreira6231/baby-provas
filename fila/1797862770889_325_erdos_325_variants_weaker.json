@@ -1,0 +1,1 @@
+{"id": "325:erdos_325.variants.weaker", "prova": "  intro ε hε k hk\n  exact ⟨1, Filter.eventually_atTop.mpr ⟨0, fun x hx => by positivity⟩⟩", "auxiliares": "", "selo": "7d91313ada2cb7e355c2181649b94607368d89dc1f225c455ce810fe51229b2c", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-21 14:19"}

@@ -1,1 +1,0 @@
-{"id": "1052:isUnitaryPerfect_146361946186458562560000", "prova": "  stop\n  norm_num [IsUnitaryPerfect, properUnitaryDivisors]\n  decide +kernel", "auxiliares": "", "selo": "2a238ca0d0ca83dfa486d3e7d8cc2a88c3ab5147f2ddc67a32789bf0c1d40e45", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-21 07:20"}

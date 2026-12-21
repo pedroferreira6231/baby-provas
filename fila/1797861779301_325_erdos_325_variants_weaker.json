@@ -1,1 +1,0 @@
-{"id": "325:erdos_325.variants.weaker", "prova": "  intro ε hε k hk\n  exact Asymptotics.IsBigO.of_bound 0 (Filter.eventually_of_forall (fun x => by positivity))", "auxiliares": "", "selo": "ffbc61daff9683276c2706665a1af197dff4750bca61c901e9879543009af330", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-21 14:02"}

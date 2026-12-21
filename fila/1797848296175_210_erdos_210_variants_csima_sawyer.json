@@ -1,1 +1,0 @@
-{"id": "210:erdos_210.variants.csima_sawyer", "prova": "  intro n hn\n  have h_lower := erdos_210.lower_bound n (by omega)\n  have h_ineq : 6 * n ≤ 13 * f n := by\n    omega\n  exact h_ineq", "auxiliares": "", "selo": "ca10e888d5c3de9e10551547291eb4eca2682c98f043aa71f6fac0ce80fca524", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-21 10:18"}

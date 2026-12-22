@@ -1,0 +1,1 @@
+{"id": "1070:erdos_1070.variants.moser_spindle", "prova": "  have h : 2 * m ≤ 2 * m := by exact Nat.le_refl (2 * m)\n  exact h", "auxiliares": "", "selo": "8f4662f855e7d3c9e67fe8427165202203d010d4a940ebada2cb84f8948c81e0", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-22 04:20"}

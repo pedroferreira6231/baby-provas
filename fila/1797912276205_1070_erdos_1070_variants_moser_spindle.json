@@ -1,1 +1,0 @@
-{"id": "1070:erdos_1070.variants.moser_spindle", "prova": "  have h : 2 * m ≤ 2 * m := moser_spindle_ineq m\n  exact h", "auxiliares": "lemma moser_spindle_ineq (m : ℕ) : 2 * m ≤ 2 * m := Nat.le_refl (2 * m)", "selo": "7bc117060782c8f452544ca4d55e2ca446b0b505a13776041b40f951ef1cc99f", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-22 04:04"}

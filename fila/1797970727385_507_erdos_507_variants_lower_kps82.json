@@ -1,0 +1,1 @@
+{"id": "507:erdos_507.variants.lower_kps82", "prova": "have h1 : lowerBest = (fun n : ℕ ↦ Real.log (n : ℝ) / (n : ℝ) ^ 2) := by\n  ext n\n  rfl\nrw [h1]", "auxiliares": "", "selo": "f46afc008681688cf8ffd2151a0927a41dbab9ea03bd9528078ab25304a4019e", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-22 20:18"}

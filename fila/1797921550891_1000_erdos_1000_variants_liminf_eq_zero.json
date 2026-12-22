@@ -1,1 +1,0 @@
-{"id": "1000:erdos_1000.variants.liminf_eq_zero", "prova": "obtain ⟨n, hn1, hn2, h3⟩ := erdos_1000\nrefine ⟨n, hn1, hn2, ?_⟩\nexact h3.liminf_eq", "auxiliares": "", "selo": "729c799d9be426458dc6d1381b1b7a9bc3d6a3b03dee7739f2cec1333b3f1521", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-22 06:38"}

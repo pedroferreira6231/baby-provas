@@ -1,1 +1,0 @@
-{"id": "955:erdos_955.variants.pollack_primes", "prova": "have h_prime_density : (Set.setOf Nat.Prime).HasDensity 0 := Prime.hasDensity_zero\nexact erdos_955 (Set.setOf Nat.Prime) h_prime_density", "auxiliares": "", "selo": "366ebdc2cc03c40715586e8d76e15f29cc2d3d7e69db2bf0ac73f3dae9c76ea4", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-23 01:17"}

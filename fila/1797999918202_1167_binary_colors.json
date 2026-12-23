@@ -1,1 +1,0 @@
-{"id": "1167:binary_colors", "prova": "  intro h\n  apply erdos_1167 r hr lam hlam 2 (by norm_num) κ hκ h", "auxiliares": "", "selo": "985976ac1d6f647e31cab23a80b456fea8e5a245c24e6d7d5a164f2d0d3c7657", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-23 04:25"}

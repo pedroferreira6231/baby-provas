@@ -1,1 +1,0 @@
-{"id": "997:erdos_997.variants.irrational", "prova": "obtain ⟨α, hα⟩ : ∃ α : ℝ, Irrational α := ⟨Real.sqrt 2, Real.irrational_sqrt_two⟩\nexact ⟨α, hα, erdos_997 α⟩", "auxiliares": "", "selo": "f36cb5dc6ad276afe384cb7f1e7a1cb1dddc8021cdd6f079a4c3059255aa2eae", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-23 14:12"}

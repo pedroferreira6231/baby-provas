@@ -1,0 +1,1 @@
+{"id": "813:erdos_813.variants.upper", "prova": "obtain ⟨_, h2⟩ := erdos_813.variants.erdos_hajnal\nuse 1 / 12\nrefine ⟨by norm_num, ?_⟩\nhave : (1 : ℝ) / 2 - 1 / 12 = 1 / 2 := by norm_num\nrwa [this]", "auxiliares": "", "selo": "df06947f6f27d025a5b5b5cb5cf5e8a20c38a2df1a38e37038aab37fd4ddb86c", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-23 14:24"}

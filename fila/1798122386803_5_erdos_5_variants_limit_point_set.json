@@ -1,1 +1,0 @@
-{"id": "5:erdos_5.variants.limit_point_set", "prova": "rw [Set.ext]; intro x\nexact ⟨fun hx => hx, fun hx => hx⟩", "auxiliares": "", "selo": "fc068c64f61ea86deb57d4c27af1423f653dd65a686d94d2e69d3f4da279a47e", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-24 14:26"}

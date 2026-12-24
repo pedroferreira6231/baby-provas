@@ -1,0 +1,1 @@
+{"id": "704:erdos_704.variants.cube_colouring", "prova": "  intro n\n  use 1\n  refine ⟨SimpleGraph.Colorable.bot _, ?_⟩\n  positivity", "auxiliares": "", "selo": "d3d69375dc984dd72b9648e69a8c68d1be833772239bb42cb37c490f038cedbe", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-24 07:13"}

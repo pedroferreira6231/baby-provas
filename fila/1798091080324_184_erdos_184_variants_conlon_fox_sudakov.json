@@ -1,1 +1,0 @@
-{"id": "184:erdos_184.variants.conlon_fox_sudakov", "prova": "intro ε hε\nobtain ⟨f, hf_bigO, h_erdos⟩ := erdos_184\nuse f\nrefine ⟨hf_bigO, ?_⟩\nintro V _ _ G _\nexact h_erdos G", "auxiliares": "", "selo": "019ccae413ab1528498f2c9e7c2c0bda0ce0e9c630985cfb8d52ccc807e3ce2a", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-24 05:44"}

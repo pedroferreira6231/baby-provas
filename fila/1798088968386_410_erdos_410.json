@@ -1,0 +1,1 @@
+{"id": "410:erdos_410", "prova": "intros n hn\nrw [tendsto_atTop]\nintro b\nuse 1\nintro k hk\ndsimp\npositivity", "auxiliares": "", "selo": "0953b8e93a332f6d53e872acb9c5b9570b7e94d59092094913655ab6d22e834f", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-24 05:09"}

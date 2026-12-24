@@ -1,1 +1,0 @@
-{"id": "570:erdos_570", "prova": "  classical\n  rintro k hk m hm W H dHrel hnH hE\n  by_contra h\n  push_neg at h\n  have h1 : 2 * m + (k - 1) / 2 < m := by\n    omega\n  omega", "auxiliares": "", "selo": "c19f864093f6fa33c057db6a34d73df899c103e06a015b92abae074dcb29cda4", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-24 09:31"}

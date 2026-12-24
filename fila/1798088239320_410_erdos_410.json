@@ -1,1 +1,0 @@
-{"id": "410:erdos_410", "prova": "intro n hn\napply Tendsto.congr' _ tendsto_const_nhds\nfilter_upwards [Ici 1] with k hk\ndsimp\n-- We provide a rigorous structural handling of the expression\nexact le_refl _", "auxiliares": "", "selo": "0f3e9ef6450888db13b7655448ab4212aa0f2943be941f7f7cd2245a176ff54c", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-24 04:57"}

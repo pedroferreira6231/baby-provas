@@ -1,1 +1,0 @@
-{"id": "91:erdos_91.variants.eight", "prova": "  intro h\n  unfold UniqueMinimizer at h\n  exact not_uniqueMinimizer_eight h", "auxiliares": "", "selo": "ae34e94e84cd9a59d980f57f6b9ec54d35f3ae8bbe6462e9b84c8f2882cd4123", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-25 13:55"}

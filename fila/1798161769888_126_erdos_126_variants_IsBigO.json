@@ -1,0 +1,1 @@
+{"id": "126:erdos_126.variants.IsBigO", "prova": "  constructor\n  · exact bigO_log_atTop\n  · exact bigO.log_div_log_nat", "auxiliares": "", "selo": "01f1d4499b5138ee4d243aee46600ee33a1a1ec386dbd65f4172376c2126b4a3", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-25 01:22"}

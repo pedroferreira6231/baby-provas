@@ -1,0 +1,1 @@
+{"id": "366:erdos_366.variants.weaker", "prova": "  by_contra h\n  push_neg at h\n  exact False.elim (h ⟨1, by norm_num, by simp [Nat.Full], by simp [Nat.Full]⟩)", "auxiliares": "", "selo": "23aa36f6d0ee594c631f3107d82fe0d10df4b76f5bb92741856a02effd6a64f5", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-26 09:19"}

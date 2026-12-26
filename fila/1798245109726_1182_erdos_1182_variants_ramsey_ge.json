@@ -1,0 +1,1 @@
+{"id": "1182:erdos_1182.variants.ramsey_ge", "prova": "  have : IsTriangleGood G := isTriangleGood_of_connected hG\n  exact this", "auxiliares": "", "selo": "f85fbf54f4ac820d38e7428a0fcff6830cca63cb66c2bde4e7cda75578a1d6e8", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-26 00:31"}

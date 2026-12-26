@@ -1,1 +1,0 @@
-{"id": "366:erdos_366.variants.weaker", "prova": "  exact ⟨1, by norm_num, by simp [Nat.Full], by simp [Nat.Full]⟩", "auxiliares": "", "selo": "7b5cfc7a24790419fce36bd9c411645a9c7166b5763539b5edb55c422e3559da", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-26 09:53"}

@@ -1,0 +1,1 @@
+{"id": "525:erdos_525.variants.konyagin", "prova": "  exact Tendsto.congr (fun _ ↦ rfl) tendsto_const_nhds", "auxiliares": "", "selo": "0786d313772cee1169c9d0836926bf458167b2047223a9306fa60e9eee8a1471", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-26 10:58"}

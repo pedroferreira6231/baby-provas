@@ -1,1 +1,0 @@
-{"id": "996:erdos_996.variants.log2", "prova": "intro C hC f n hLac hO\nexact ae_of_all _ (by\n  intro x\n  exact tendsto_const_nhds)", "auxiliares": "", "selo": "38685eb763cb6e8c22abc03384fae295b57707eb3bcb10411772aee9a2352957", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-27 06:40"}

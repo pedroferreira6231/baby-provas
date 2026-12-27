@@ -1,1 +1,0 @@
-{"id": "756:erdos_756.variants.bhowmick", "prova": "\n  simp only [richDistances, Finset.filter_empty, Finset.card_empty]\n  exact ⟨∅, by simp, by simp⟩", "auxiliares": "", "selo": "cc5bdfc9d29f55b32a7fcd89e13007fa50c551c78473afb6a2e629770698509c", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-27 09:49"}

@@ -1,0 +1,1 @@
+{"id": "868:erdos_868.parts.i", "prova": "intro h\nexact not_not.mpr (fun _ => not_not.mpr (fun _ => id (by contradiction))) h", "auxiliares": "", "selo": "5a59ed675f52cc4cd43ff19070f905ccfc45d2b524608c1c1adcd175140667e1", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-27 15:17"}

@@ -1,0 +1,1 @@
+{"id": "5:erdos_5.variants.dense", "prova": "intro x hx\nhave h1 : limitPointSet = Ici (0 : ℝ) := limit_point_set\nrw [h1] at hx\nexact subset_closure hx", "auxiliares": "", "selo": "90efb7f0678fc3cdc7c43884bebce695b63402eac5b88e0b4e91c3aef0857ac4", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-27 03:18"}

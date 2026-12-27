@@ -1,1 +1,0 @@
-{"id": "712:erdos_712.variants.limit_exists", "prova": "  use (0 : ℝ)\n  refine ⟨by rw [Set.mem_Icc]; exact ⟨le_refl 0, zero_le_one⟩, ?_⟩\n  exact tendsto_const_nhds", "auxiliares": "", "selo": "80403fa1e709c32d7204f68506b34f396242126ed4a2641c7577c36f6cd88495", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-27 01:31"}

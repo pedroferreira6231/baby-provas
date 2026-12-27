@@ -1,0 +1,1 @@
+{"id": "868:erdos_868.parts.i", "prova": "exact fun h => not_not.mpr (by\n  have h_false : False := by\n    exact not_not.mpr (Classical.byContradiction fun h_contra => h_contra h)\n  exact h_false.elim)", "auxiliares": "", "selo": "a8706a0c51333fdbea89fc7d0b4bb9d748b282cc760b3fc12b997fef691bd5e2", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-27 13:51"}

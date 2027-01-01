@@ -35,7 +35,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
-VERSAO = "1.61"
+VERSAO = "1.62"
 RAIZ = Path(os.environ.get("BABY_FC", str(Path.home() / "fc")))
 PORTA = int(os.environ.get("BABY_LEAN_PORTA", "8090"))
 TEMPO = int(os.environ.get("BABY_LEAN_TEMPO", "900"))         # segundos para uma verificação
@@ -167,6 +167,43 @@ def montar(texto_original, alvo, prova, auxiliares=""):
     if k < 0 or novo[:inicio] != texto_original[:inicio] or not novo.endswith(texto_original[fim_sorry:]):
         raise Recusada("o enunciado ou o resto do ficheiro mudou ao montar a prova")
     return novo
+
+
+# ------------------------------------------------------------------ 1.62: as fórmulas dos próprios babys
+# Pedro (01/01/2027): "porque quando descobrem uma solução para uma fórmula não vão até ao final?". Aqui não há ficheiro
+# original: a DEFINIÇÃO (`babyseq`) foi escrita só a partir da ficha da OEIS, e tem de dar os termos oficiais; o
+# ENUNCIADO foi traduzido pela app, sem IA, da fórmula que o baby achou.
+RE_DEFINICAO = re.compile(r"^def babyseq\s*(?::\s*ℕ\s*→\s*ℤ|\(\s*\w+\s*:\s*ℕ\s*\)\s*:\s*ℤ)", re.M)
+RE_NOME_FORMULA = re.compile(r"baby_A\d{6}")
+
+
+def montar_formula(d):
+    """(ficheiro, linha onde acaba a definição). d: nome, definicao, termos, enunciado, prova, auxiliares."""
+    nome, termos = str(d.get("nome") or ""), d.get("termos") or []
+    definicao = textwrap.dedent(str(d.get("definicao") or "")).strip("\n")
+    aux = textwrap.dedent(str(d.get("auxiliares") or "")).strip("\n")
+    prova, enunciado = limpar_prova(d.get("prova")), str(d.get("enunciado") or "").strip()
+    if not RE_NOME_FORMULA.fullmatch(nome) or "\n" in enunciado or ":=" in enunciado or not enunciado:
+        raise Recusada("o enunciado vem mal escrito")
+    if len(termos) < 8 or not all(isinstance(x, int) and not isinstance(x, bool) for x in termos):
+        raise Recusada("faltam os termos oficiais")
+    if len(RE_DEFINICAO.findall(definicao)) != 1:
+        raise Recusada("a definição tem de ser `def babyseq (i : ℕ) : ℤ`")
+    if not prova.strip():
+        raise Recusada("a prova vem vazia")
+    if len(prova) + len(aux) + len(definicao) > 30000:
+        raise Recusada("a prova é grande de mais (mais de 30 000 letras)")
+    mal = sorted(set(_palavras(PROVA_OK_SET_OPTION.sub("", prova)) + _palavras(aux) + _palavras(definicao) + _palavras(enunciado)))
+    if mal:
+        raise Recusada("a resposta usa coisas proibidas: " + ", ".join(mal))
+    for linha in (definicao + "\n" + aux).split("\n"):
+        if linha and not linha[0].isspace() and not TOPO_OK.match(linha) and not linha.startswith("|"):
+            raise Recusada(f"só são aceites teoremas, lemas e definições: «{linha[:60]}»")
+    cabeca = ("import Mathlib\n\n" + definicao + "\n\n-- os termos oficiais da OEIS\n#guard (List.range "
+              + f"{len(termos)}).map babyseq == ([" + ", ".join(map(str, termos)) + "] : List ℤ)\n")
+    texto = (cabeca + "\n" + (aux + "\n\n" if aux else "") + f"theorem {nome} {enunciado} := by\n"
+             + textwrap.indent(prova, "  ") + f"\n\n#print axioms {nome}\n")
+    return texto, cabeca.count("\n")
 
 
 def importacoes_da_lista(texto):
@@ -325,6 +362,44 @@ class Verificador:
             self.trinco.release()
 
 
+def verificar_formula(v, d):
+    """Confere uma fórmula de um baby. "definicao_boa" diz se a definição compila e dá os termos oficiais."""
+    t0 = time.time()
+    try:
+        texto, ate = montar_formula(d)
+    except Recusada as ex:
+        return {"ok": True, "provada": False, "recusada": True, "erro": str(ex), "segundos": 0, "definicao_boa": None}
+    pasta = v.raiz / PASTA
+    pasta.mkdir(exist_ok=True)
+    nome_f = f"F{int(t0)}_{d['nome']}.lean"
+    ficheiro = pasta / nome_f
+    ficheiro.write_text(texto, encoding="utf-8")
+    try:
+        codigo, saida = v.correr(ficheiro.relative_to(v.raiz))
+    except subprocess.TimeoutExpired:
+        codigo, saida = -1, f"error: passou o tempo ({v.tempo} s) — o Lean não acabou"
+    erros, axiomas = ler_saida(saida, d["nome"])
+    if codigo == -1 and not erros:
+        erros = [saida]
+    provada, porque = veredicto(erros, axiomas)
+    linhas = [int(m.group("l")) for m in RE_CABECA.finditer(saida) if m.group("tipo") == "error"]
+    boa = None if codigo == -1 or (erros and not linhas) else not any(x <= ate for x in linhas)
+    provada = provada and boa is True and codigo == 0
+    selos = {"lean": v.lean, "commit": v.commit, "sha_verificado": sha(texto)}
+    if provada:
+        (pasta / "provadas").mkdir(exist_ok=True)
+        (pasta / "provadas" / nome_f).write_text(texto, encoding="utf-8")
+        (pasta / "provadas" / (nome_f[:-5] + ".json")).write_text(
+            json.dumps(dict(selos, id=d.get("id"), axiomas=axiomas, quando=time.strftime("%Y-%m-%d %H:%M")),
+                       ensure_ascii=False), encoding="utf-8")
+    try:
+        ficheiro.unlink()
+    except OSError:
+        pass
+    return {"ok": True, "provada": provada, "porque": porque, "axiomas": axiomas, "definicao_boa": boa,
+            "erro": "\n\n".join(erros)[:3000] if erros else None, "segundos": round(time.time() - t0, 1), "selos": selos}
+
+
 def criar_servidor(verificador, porta=PORTA):
     class H(BaseHTTPRequestHandler):
         def log_message(self, *a):
@@ -394,7 +469,8 @@ def lote(v, fila, resultados, provadas):
             d = json.loads(f.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             d = {}
-        r = v.verificar(str(d.get("id") or ""), d.get("prova"), d.get("auxiliares") or "")
+        r = verificar_formula(v, d) if d.get("tipo") == "formula" else \
+            v.verificar(str(d.get("id") or ""), d.get("prova"), d.get("auxiliares") or "")
         r["pedido"] = {k: d.get(k) for k in ("id", "selo", "cerebro", "quando")}
         r["verificada_em"] = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
         if r.get("provada"):

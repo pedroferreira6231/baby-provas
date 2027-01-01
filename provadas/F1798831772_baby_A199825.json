@@ -1,0 +1,1 @@
+{"lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)", "commit": "04937a4cccadd0a205abdf2c706938c6c95e4177", "sha_verificado": "944d5feca6655e8ac6b06d0ec7c628553ba7ce6385392c2c1d8076cacc7b3bdb", "id": "Baby:A199825", "axiomas": ["propext", "Classical.choice", "Quot.sound"], "quando": "2027-01-01 19:29"}

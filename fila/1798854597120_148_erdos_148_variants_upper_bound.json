@@ -1,1 +1,0 @@
-{"id": "148:erdos_148.variants.upper_bound", "prova": "  use fun _ => 0\n  refine ⟨Asymptotics.isLittleO_zero _ _, ?_⟩\n  filter_upwards [Filter.Ici_mem_atTop 0] with k _\n  exact_mod_cast le_refl _", "auxiliares": "", "selo": "f60457e9ca1cb9747566483a664cebc8e6fa52a1a992ddeded922ef2f032ded7", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-28 07:28"}

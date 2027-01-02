@@ -1,0 +1,1 @@
+{"id": "91:erdos_91.test.equiTriangle_unique_optimal", "prova": "  intro A hA\n  have h_opt : IsOptimal equiTriangle 3 := erdos_91.test.equiTriangle_optimal\n  exact (IsOptimal.unique hA h_opt)", "auxiliares": "", "selo": "abdfc580360030018b26aef6c45f891c0cf6c61f89e876069c7492e9ecf6ac0b", "cerebro": "groq", "modelo": "openai/gpt-oss-20b", "quando": "2027-01-02 11:27"}

@@ -1,0 +1,1 @@
+{"id": "297:erdos_297", "prova": "refine ⟨?_, ?_⟩\n· refine ⟨lambdaOf 1, ?_, ?_⟩\n  · dsimp [massIntegral, lambdaOf]\n  · intro y hy\n    dsimp [massIntegral, lambdaOf] at hy ⊢\n· dsimp [erdos_297.answer]", "auxiliares": "", "selo": "f325444fdf5840bd03c00d25a7b83139e30dea4a403800d473174e9b5a2695b0", "cerebro": "gemini", "modelo": "gemini", "quando": "2026-12-28 08:00"}

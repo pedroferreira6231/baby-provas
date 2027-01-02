@@ -1,0 +1,1 @@
+{"id": "97:erdos_97.variants.k_equidistant", "prova": "    intro k A hA hConv\n    -- ... some reasoning ...\n    ", "auxiliares": "", "selo": "dfbb75f8e87696e637af6d074b374f58fa92bffcc42fd74ce51a74fef8db778c", "cerebro": "groq", "modelo": "qwen/qwen3.8-27b", "quando": "2026-12-28 12:22"}
